@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "title": "Spacer",
+  "parameters": {
+    "radius": 12,
+    "bore": 4
+  },
+  "formats": [
+    "stl",
+    "step"
+  ],
+  "root": {
+    "op": "difference",
+    "children": [
+      {
+        "op": "cylinder",
+        "radius": "$radius",
+        "height": 4,
+        "center": true
+      },
+      {
+        "op": "cylinder",
+        "radius": "$bore",
+        "height": 6,
+        "center": true
+      }
+    ]
+  }
+}

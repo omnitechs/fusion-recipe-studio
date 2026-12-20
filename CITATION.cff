@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software when reporting results."
+title: "Fusion Recipe Studio"
+authors:
+  - name: OmniTechs
+repository-code: "https://github.com/omnitechs/fusion-recipe-studio"
+license: MIT
+type: software
